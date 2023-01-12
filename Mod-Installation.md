@@ -23,7 +23,7 @@ By the end of the process, your /mod folder should look like the picture above, 
   * Slightly stale: Stable pre-packed zip releases: https://github.com/rderekp/The-Grand-Combo/releases
 
 
-## Increased Performace (64-bit PCs Only)
+# Increased Performace (64-bit PCs Only)
 
 1. Download laa_2_0_4.zip from the site: https://www.techpowerup.com/forums/threads/large-address-aware.112556/
 2. Open the .exe
