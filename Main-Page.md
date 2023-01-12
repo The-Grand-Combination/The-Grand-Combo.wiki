@@ -10,3 +10,5 @@ Secondly, we want to quash existing bugs, especially in existing decisions and e
 Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and entertaining, making it feel modern again.
 
 ## Features
+
+### New Map
