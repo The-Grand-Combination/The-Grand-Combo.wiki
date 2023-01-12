@@ -21,9 +21,12 @@ TGC has the currently largest and most accurate Victoria II map from Vanilla and
 
 A better map requires better people living on it; TGC's culture map is meticulously designed to highlight the sociocultural intricacies of each location. The assimilation mechanics have been also revamped so that the player can interact more effectively with this map.
 
+![209995096-c8b0d761-ab75-49cd-bb9b-cc210ca114ff](https://user-images.githubusercontent.com/78610822/211946274-09aaf2b1-58ed-4a7a-b016-5a68d624ad24.png)
+
 ### Flavor and New Content
 
 TGC, like many other Victoria 2 mods, is no stranger to additional historical content and flavor. From fresh events and decisions to new formables and plausible alternative historical pathways, the player can pursue and satisfy their geographical and roleplay desires.
+![209615454-4059c489-edc9-4b54-971a-92b83e093791](https://user-images.githubusercontent.com/78610822/211946340-7bb09894-4b17-4247-9adc-2860392fdd4a.png)
 We strongly try to avoid "railroading", focusing our modding efforts instead on a mechanical and detailed approach rather than novel-style gameplay is our focus as a team, this lets us provide with options not just to the player but also to the AI, making the game more intriguing, flexible, and unexpectable.
 
 When playing TGC, there will always be cool "look what the AI did this time" moments during your campaigns.
