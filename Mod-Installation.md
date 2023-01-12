@@ -22,7 +22,6 @@ By the end of the process, your /mod folder should look like the picture above, 
   * Fresh off the press version: You can use the GitHub Desktop application. This is slightly more complicated but preferable since downloading the zip through the browser can lead to corrupted files being downloaded which can cause the game to crash. For instructions on this go to the #install-instructions channel on the Discord.
   * Slightly stale: Stable pre-packed zip releases: https://github.com/rderekp/The-Grand-Combo/releases
 
-![64](https://user-images.githubusercontent.com/32886642/209701835-8fccabf5-35d0-4613-9d8e-5aaba237a2fe.png)
 
 For Increased Performace(64-bit PCs):
 1. Download laa_2_0_4.zip from the site: https://www.techpowerup.com/forums/threads/large-address-aware.112556/
