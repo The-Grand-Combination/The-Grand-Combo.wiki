@@ -25,6 +25,8 @@ A better map requires better people living on it; TGC's culture map is meticulou
 
 ### Flavor and New Content
 
+![209615454-4059c489-edc9-4b54-971a-92b83e093791](https://user-images.githubusercontent.com/78610822/211946340-7bb09894-4b17-4247-9adc-2860392fdd4a.png) align="right"/>
+
 <br>
 TGC, like many other Victoria 2 mods, is no stranger to additional historical content and flavor. From fresh events and decisions to new formables and plausible alternative historical pathways, the player can pursue and satisfy their geographical and roleplay desires.
 <br>
@@ -34,9 +36,6 @@ We strongly try to avoid "railroading", focusing our modding efforts instead on 
 When playing TGC, there will always be cool "look what the AI did this time" moments during your campaigns.
 
 <br clear="right"/>
-
-![209615454-4059c489-edc9-4b54-971a-92b83e093791](https://user-images.githubusercontent.com/78610822/211946340-7bb09894-4b17-4247-9adc-2860392fdd4a.png)
-
 
 ### New PoPs and Buildings
 
