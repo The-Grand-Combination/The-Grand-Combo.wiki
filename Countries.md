@@ -74,7 +74,7 @@ This is a list of countries or tags in The Grand Combination
 * Brittany
 * Corsica
 * France
- * Nationalist France
+* * Nationalist France
 * Lorraine
 * Monaco
 * Normandy
