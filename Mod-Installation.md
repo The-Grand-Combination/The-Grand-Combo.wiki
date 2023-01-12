@@ -35,7 +35,8 @@ By the end of the process, your /mod folder should look like the picture above, 
 
 4. Once you've clicked the right button this window will open, in it switch to the URL tab marked by the first red arrow, then enter the following link:
 https://github.com/rderekp/The-Grand-Combo.git
-In the box marked by the next red arrow, note the address given in the local path box, this is where GitHub will place your install of the mod, there is a way to make it so that it does this directly into your Victoria 2 mod folder however that is beyond the scope of this guide. After you've filled in the box as you're supposed to press clone and it will start downloading the files.
+In the box marked by the next red arrow, note the address given in the local path box, this is where GitHub will place your install of the mod.
+* There is a way to make it so that it does this directly into your Victoria 2 mod folder however that is beyond the scope of this guide. After you've filled in the box as you're supposed to press clone and it will start downloading the files.
 ![image](https://user-images.githubusercontent.com/78610822/212080638-cf748db4-96d0-4881-a84a-be2c6933da4a.png)
 
 5. Once the repository has finished downloading you need to press the arrow marked by the upper red arrow, then once the dropdown menu opens click on the "Developer-Build" branch marked by the second red arrow (unless you know what you're doing and intentionally want to play on a different branch) After you have successfully completed these steps you can find the files of the mod in the folder marked in local path, this will most likely be "...\My Documents\Github" from here you can copy paste (DO NOT cut/drag, make sure to actually copy) the mod files to the folder instructed in the normal installation instructions above those for GithubDesktop.
