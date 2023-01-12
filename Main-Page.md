@@ -1,4 +1,4 @@
-# The Grand Combination Mod
+# Information
 
 The Grand Combination (TGC) is a complete Victoria II overhaul that started as an attempt to merge all the various disparate HFM and HPM based submods into a single modding experience, however, this objective was reached long ago.
 Nowadays, the team aims to improve historical accuracy and detail by adding plausible alt-history paths, immersive flavor to all nations, and designing new mechanics to make Victoria 2 feel new and refreshed again.
