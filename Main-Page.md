@@ -50,11 +50,11 @@ Our two new PoPs: Pioneers and Tribesmen allow for a never-seen experience when 
 
 ## Submods
 
-![Mapskins](https://user-images.githubusercontent.com/32886642/209603913-7d6cd0c8-8465-436f-98ed-71eb46f4f7c2.png)
+### Map Styles
 
 Given how TGC completely overhauls the map and the game's mechanics, most (if not all) map mods and addons won't work here. Of course, to compensate for that, TGC has 3 map skins for players to pick from besides the default one: [Pastel ThickBorders](https://github.com/emprahtheodosius/PastelThickBordersMod), a high contrast, improved version of the default map. HFM Style Map, a map with a color scheme similar to HFM's default map. And the classic [Belle Cartographie](https://github.com/emprahtheodosius/BelleCartographieTGC), a map skin aiming to mimic old victorian style maps. 
 
-![HFMcolorsBanner](https://user-images.githubusercontent.com/32886642/210180842-e345ac2b-177c-4e10-bbe2-d2ee0af9c05d.png)
+### HFM Culture Colors
 
 
 <img src="https://user-images.githubusercontent.com/32886642/210180849-68eb68b0-727c-4153-9ed7-e04783815add.png" align="left"/>
@@ -70,7 +70,7 @@ In the default mod, the culture colors of Europe have been changed to reflect th
 
 <br clear="left"/>
 
-![DirectImmigrationBanner](https://user-images.githubusercontent.com/32886642/209609103-4b6d5404-d080-45fe-85cf-17086b2a90c0.png)
+Direct Immigration
 
 <img src="https://user-images.githubusercontent.com/32886642/209609120-3c9dafc3-c115-4f99-9264-85231a576c12.png" align="right"/>
   
@@ -84,7 +84,7 @@ With it, it's possible to influence migration with ease to adjust the country's 
 
 <br clear="right"/>
 
-![Orchestra](https://user-images.githubusercontent.com/32886642/209892139-cad0287e-33bd-4035-9134-19b9693bb170.png)
+The Grand Orchestra (Music)
 
 ![HighClassBanner](https://user-images.githubusercontent.com/32886642/210163119-4ba0270f-27b1-4a5f-8eef-1c59383f94e9.png)
 
@@ -98,7 +98,7 @@ TGC's official music submod! With hours of carefully curated classic and folk mu
 
 Due to download size constraints, The Grand Orchestra is stored in another repository, which you can access by clicking [here](https://github.com/joelAVS/The-Grand-Orchestra).
 
-![namebanner](https://user-images.githubusercontent.com/32886642/209714495-d6c3915c-82e8-4c10-b220-6bc81d67ef80.png)
+Endonymic Country Names
 
 <img src="https://user-images.githubusercontent.com/32886642/209714354-62dd65c5-f9b7-43a6-bb0c-c32a98774373.png" align="left"/>
   
@@ -112,7 +112,5 @@ With the Endonymic Localization submod, by Guy from the Land of Phillip II, coun
 
 
 <br clear="left"/>
-
-![more](https://user-images.githubusercontent.com/32886642/209707903-f3fa035a-d1c5-429e-8c5e-4d1b1f48f8e5.png)
 
 The features listed here are just a fraction of what TGC has to offer, it's a full overhaul after all. New map, new provinces, tons of flavor, interesting but non railroady event chains, improved reform system, useful submods, adjusted economy, no liquidity crisis, new mechanics like improved pop growth, ideological spread, improved assimilation mechanics and much much more.
