@@ -7,6 +7,10 @@ Firstly, we want to make a map that accurately reflects January 1, 1836 as we ca
 Secondly, we want to quash existing bugs, especially in existing decisions and events.
 Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and entertaining, making it feel modern again.
 
+# Relevant Pages
+
+> 
+
 # Features
 
 ## New Map
