@@ -13,4 +13,22 @@ Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and en
 
 ### New Map
 
-TGC has the currently largest, most accurate, and well-made Victoria II map from Vanilla and all other mods, including an expanded 25% larger map with hundreds, if not thousands, of additional provinces, an improved map projection, enhanced coastlines and borders, and a slew of other improvements. As of our motto, "No detail in history is too small to not be represented".
+TGC has the currently largest, most accurate, and well-made Victoria II map from Vanilla and all other mods, including an expanded 25% larger map with hundreds, if not thousands, of additional provinces, an improved map projection, enhanced coastlines and borders, and a slew of other improvements. As of our motto, "No detail in history is too small to not be represented". ![209994969-e8232250-1b02-432b-b57d-8dd98b247653](https://user-images.githubusercontent.com/78610822/211946017-00daf35a-70bb-4338-b0a0-6c74d979201f.png)
+
+### Better Culture and PoP Distribution
+
+A better map requires better people living on it; TGC's culture map is meticulously designed to highlight the sociocultural intricacies of each location. The assimilation mechanics have been also revamped so that the player can interact more effectively with this map.
+
+### Flavor and New Content
+
+TGC, like many other Victoria 2 mods, is no stranger to additional historical content and flavor. From fresh events and decisions to new formables and plausible alternative historical pathways, the player can pursue and satisfy their geographical and roleplay desires.
+We strongly try to avoid "railroading", focusing our modding efforts instead on a mechanical and detailed approach rather than novel-style gameplay is our focus as a team, this lets us provide with options not just to the player but also to the AI, making the game more intriguing, flexible, and unexpectable.
+
+When playing TGC, there will always be cool "look what the AI did this time" moments during your campaigns.
+
+### New PoPs and Buildings
+
+Banks and Universities provide the player with new playstyles and methods to spend money. Universities are costly, but they provide prestige and a steady source of research points, giving the player the opportunity to pull ahead on research and become a technological powerhouse. Development banks will assist local landowners in developing their farms and considerably increasing farming capacity, allowing the player to develop their economy by investing in RGOs rather than just industrialization, creating a never-seen before playstyle.
+
+Our two new PoPs: Pioneers and Tribesmen allow for a never-seen experience when it comes to expanding and colonizing new lands. Pioneers, who are usually seen in lands ripe for colonization are a special pop that can work as both a farmer and a soldier, a worker always ready to get his trusty rifle and protect his land.
+Tribesmen are similarily unique PoPs, in the sense that they are harder to integrate into western society, and have no plans in working with settlers. Why would a native pick up a hoe and start farming as soon as someone steps into their lands? These two new PoPs open room to vast possibilities in terms of flavor, immersion, and gameplay, something which you may never see in any other mod.
