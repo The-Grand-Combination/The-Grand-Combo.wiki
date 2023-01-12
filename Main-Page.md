@@ -37,7 +37,7 @@ When playing TGC, there will always be cool "look what the AI did this time" mom
 
 <br clear="right"/>
 
-### New PoPs and Buildings
+##### New PoPs and Buildings
 
 <img src="https://user-images.githubusercontent.com/32886642/209606164-6a4d50a4-da8d-489f-a5e0-d3e0e3580e58.png" align="left"/>
 
