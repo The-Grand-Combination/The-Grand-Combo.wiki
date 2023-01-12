@@ -136,12 +136,12 @@ TGC was made possible by the following developers and mods:
 
 Current TGC Developers:
 
-*ColdSlav/Kiwi - Lead TGC developer and South America content creator
-*Hammonia/Obstination - Map work
-*Gelre - GitHub administration and code health inspector
-*emprahtheodosius - Russia content creator
-*Wyrm - UI work, mechanic, and Brazil content creator
-*Perfo - General code work, Italy content creator
+* ColdSlav/Kiwi - Lead TGC developer and South America content creator
+* Hammonia/Obstination - Map work
+* Gelre - GitHub administration and code health inspector
+* emprahtheodosius - Russia content creator
+* Wyrm - UI work, mechanic, and Brazil content creator
+* Perfo - General code work, Italy content creator
 
 
 Honorable mentions and ex-Developers:
