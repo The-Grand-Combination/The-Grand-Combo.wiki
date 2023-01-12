@@ -117,6 +117,7 @@ The features listed here are just a fraction of what TGC has to offer, it's a fu
 
 TGC was made possible by the following developers and mods:
 
+
 JmanThunder AKA Jman - Founder of TGC
 
 u/Hammonia AKA Obstination - Historical Flavor Mod MapMod developer, Early TGC developer, and TGC map creator
@@ -147,6 +148,7 @@ Guy from the Land of Phillip II - Country Endonyms Submod
 
 many others
 
+
 Current TGC Developers:
 
 ColdSlav/Kiwi - Lead TGC developer and South America content creator
@@ -160,6 +162,7 @@ emprahtheodosius - Russia content creator
 Wyrm - UI work, mechanic, and Brazil content creator
 
 Perfo - General code work, Italy content creator
+
 
 Honorable mentions and ex-Developers:
 
