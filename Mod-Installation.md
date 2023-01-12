@@ -23,7 +23,7 @@ By the end of the process, your /mod folder should look like the picture above, 
   * Fresh off the press version: You can use the GitHub Desktop application. This is slightly more complicated but preferable since downloading the zip through the browser can lead to corrupted files being downloaded which can cause the game to crash. For instructions on this go to the #install-instructions channel on the Discord.
   * Slightly stale: Stable pre-packed zip releases: https://github.com/rderekp/The-Grand-Combo/releases
 
-# GitHub Desktop Install
+# GitHub Desktop
 
 1. Go [here](https://desktop.github.com/)
 
