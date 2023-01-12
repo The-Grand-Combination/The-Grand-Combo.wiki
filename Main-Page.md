@@ -70,7 +70,7 @@ In the default mod, the culture colors of Europe have been changed to reflect th
 
 <br clear="left"/>
 
-Direct Immigration
+### Direct Immigration
 
 <img src="https://user-images.githubusercontent.com/32886642/209609120-3c9dafc3-c115-4f99-9264-85231a576c12.png" align="right"/>
   
@@ -84,7 +84,7 @@ With it, it's possible to influence migration with ease to adjust the country's 
 
 <br clear="right"/>
 
-The Grand Orchestra (Music)
+### The Grand Orchestra (Music)
 
 ![HighClassBanner](https://user-images.githubusercontent.com/32886642/210163119-4ba0270f-27b1-4a5f-8eef-1c59383f94e9.png)
 
@@ -98,7 +98,7 @@ TGC's official music submod! With hours of carefully curated classic and folk mu
 
 Due to download size constraints, The Grand Orchestra is stored in another repository, which you can access by clicking [here](https://github.com/joelAVS/The-Grand-Orchestra).
 
-Endonymic Country Names
+### Endonymic Country Names
 
 <img src="https://user-images.githubusercontent.com/32886642/209714354-62dd65c5-f9b7-43a6-bb0c-c32a98774373.png" align="left"/>
   
