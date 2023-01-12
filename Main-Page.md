@@ -118,56 +118,101 @@ The features listed here are just a fraction of what TGC has to offer, it's a fu
 TGC was made possible by the following developers and mods:
 
 JmanThunder AKA Jman - Founder of TGC
+
 u/Hammonia AKA Obstination - Historical Flavor Mod MapMod developer, Early TGC developer, and TGC map creator
+
 anzu-3278 - Early TGC developer, general code work, GitHub administration, and content reworker
+
 rderekp - Early TGC developer, map work, bug fixes, localization
+
 GeneralVonGelre AKA Gelre - Early TGC developer, general code work, Netherlands content
+
 arkhometha - Historical Project Mod developer
+
 Sighpie - Historical Flavor Mod developer
+
 u/louisky58 - More Stuff for HFM
+
 God of Cheese & Kristjan2 - GOC PUIR
+
 MaTi5893 - TGC GreenUI
+
 vic1984 - Victoria Universalis
+
 u/YLEK111 AKA kstar234 - Hearts of Ideologies
+
 Kspeher AKA Leon v.T - German Extra Flavour Submod
+
 Guy from the Land of Phillip II - Country Endonyms Submod
+
 many others
 
 Current TGC Developers:
 
 ColdSlav/Kiwi - Lead TGC developer and South America content creator
+
 Hammonia/Obstination - Map work
+
 Gelre - GitHub administration and code health inspector
+
 emprahtheodosius - Russia content creator
+
 Wyrm - UI work, mechanic, and Brazil content creator
+
 Perfo - General code work, Italy content creator
 
 Honorable mentions and ex-Developers:
 
 JmanThunder - Founder
+
 rderekp - Comprehensive code work
+
 anzu-3278 - Comprehensive code work
+
 cae388 - Commie Mod
+
 champfish - Filibuster Content
+
 Kspeher/Leon v.T - GEF Submod
+
 Fraggy - Great Hungarian Game
+
 Frazza - Ideology Rework
+
 DrFaustie - Early TGC developer
+
 tunsku - Early TGC developer
+
 SharpEspeon - Early TGC Developer
+
 dulimbai-gurun - Minor additions and fixes
+
 MaTi5893 - GreenUI
+
 MBnomics
+
 BasedKing AKA Rennes (NLR developer) - Optimization work
+
 vjwua - TGC map contributor
+
 ShinkuroYukinari AKA ευδαιμονία - Balance and bug fixes
+
 martoeuropa
+
 NotNietzsche - Balance and bug fixes
+
 Elijah-maker AKA Abraham Lincoln (GFM developer) - Translucent menu background
+
 Sum
+
 Taka
+
 Tenno Momonga
+
 Treborlord - Balance and bug fixes
+
 TheMagicHoboTMH - Minor additions
+
 bop
+
 LouisTheFly - Minor additions and fixes
