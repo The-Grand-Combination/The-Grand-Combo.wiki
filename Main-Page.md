@@ -1,5 +1,3 @@
-# Information
-
 The Grand Combination (TGC) is a complete Victoria II overhaul that started as an attempt to merge all the various disparate HFM and HPM based submods into a single modding experience, however, this objective was reached long ago.
 Nowadays, the team aims to improve historical accuracy and detail by adding plausible alt-history paths, immersive flavor to all nations, and designing new mechanics to make Victoria 2 feel new and refreshed again.
 
@@ -9,21 +7,21 @@ Firstly, we want to make a map that accurately reflects January 1, 1836 as we ca
 Secondly, we want to quash existing bugs, especially in existing decisions and events.
 Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and entertaining, making it feel modern again.
 
-## Features
+# Features
 
-### New Map
+## New Map
 
 TGC has the currently largest and most accurate Victoria II map from Vanilla and all other mods, including an expanded 25% larger map with hundreds, if not thousands, of additional provinces, an improved map projection, enhanced coastlines and borders, and a slew of other improvements. As of our motto, "No detail in history is too small to not be represented".
 
 ![209994969-e8232250-1b02-432b-b57d-8dd98b247653](https://user-images.githubusercontent.com/78610822/211946017-00daf35a-70bb-4338-b0a0-6c74d979201f.png)
 
-### Better Culture and PoP Distribution
+## Better Culture and PoP Distribution
 
 A better map requires better people living on it; TGC's culture map is meticulously designed to highlight the sociocultural intricacies of each location. The assimilation mechanics have been also revamped so that the player can interact more effectively with this map.
 
 ![209995096-c8b0d761-ab75-49cd-bb9b-cc210ca114ff](https://user-images.githubusercontent.com/78610822/211946274-09aaf2b1-58ed-4a7a-b016-5a68d624ad24.png)
 
-### Flavor and New Content
+## Flavor and New Content
 
 <img src="https://user-images.githubusercontent.com/32886642/209615454-4059c489-edc9-4b54-971a-92b83e093791.png" align="right"/>
 
@@ -37,7 +35,7 @@ When playing TGC, there will always be cool "look what the AI did this time" mom
 
 <br clear="right"/>
 
-### New PoPs and Buildings
+## New PoPs and Buildings
 
 <img src="https://user-images.githubusercontent.com/32886642/209606164-6a4d50a4-da8d-489f-a5e0-d3e0e3580e58.png" align="left"/>
 
@@ -48,13 +46,13 @@ Our two new PoPs: Pioneers and Tribesmen allow for a never-seen experience when 
 
 <br clear="left"/>
 
-## Submods
+# Submods
 
-### Map Styles
+## Map Styles
 
 Given how TGC completely overhauls the map and the game's mechanics, most (if not all) map mods and addons won't work here. Of course, to compensate for that, TGC has 3 map skins for players to pick from besides the default one: [Pastel ThickBorders](https://github.com/emprahtheodosius/PastelThickBordersMod), a high contrast, improved version of the default map. HFM Style Map, a map with a color scheme similar to HFM's default map. And the classic [Belle Cartographie](https://github.com/emprahtheodosius/BelleCartographieTGC), a map skin aiming to mimic old victorian style maps. 
 
-### HFM Culture Colors
+## HFM Culture Colors
 
 
 <img src="https://user-images.githubusercontent.com/32886642/210180849-68eb68b0-727c-4153-9ed7-e04783815add.png" align="left"/>
@@ -70,7 +68,7 @@ In the default mod, the culture colors of Europe have been changed to reflect th
 
 <br clear="left"/>
 
-### Direct Immigration
+## Direct Immigration
 
 <img src="https://user-images.githubusercontent.com/32886642/209609120-3c9dafc3-c115-4f99-9264-85231a576c12.png" align="right"/>
   
@@ -84,7 +82,7 @@ With it, it's possible to influence migration with ease to adjust the country's 
 
 <br clear="right"/>
 
-### The Grand Orchestra (Music)
+## The Grand Orchestra (Music)
 
 ![HighClassBanner](https://user-images.githubusercontent.com/32886642/210163119-4ba0270f-27b1-4a5f-8eef-1c59383f94e9.png)
 
@@ -98,7 +96,7 @@ TGC's official music submod! With hours of carefully curated classic and folk mu
 
 Due to download size constraints, The Grand Orchestra is stored in another repository, which you can access by clicking [here](https://github.com/joelAVS/The-Grand-Orchestra).
 
-### Endonymic Country Names
+## Endonymic Country Names
 
 <img src="https://user-images.githubusercontent.com/32886642/209714354-62dd65c5-f9b7-43a6-bb0c-c32a98774373.png" align="left"/>
   
