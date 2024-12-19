@@ -15,7 +15,7 @@ Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and en
 
 ## New Map
 
-TGC has the currently largest and most accurate Victoria II map from Vanilla and all other mods, including an expanded 25% larger map with hundreds, if not thousands, of additional provinces, an improved map projection, enhanced coastlines and borders, and a slew of other improvements. As of our motto, "No detail in history is too small to not be represented".
+TGC has the currently largest and most accurate Victoria II map from Vanilla and all other mods, including an expanded 25% larger map with hundreds, if not thousands, of additional provinces, an improved map projection, enhanced coastlines and borders, and a slew of other improvements. As our motto states, "Every house a province, every man a pop, every thought a +1 prestige event."
 
 ![209994969-e8232250-1b02-432b-b57d-8dd98b247653](https://user-images.githubusercontent.com/78610822/211946017-00daf35a-70bb-4338-b0a0-6c74d979201f.png)
 
