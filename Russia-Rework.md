@@ -8,9 +8,18 @@ Currently, the main area of focus is **Poland**. This portion of the rework will
 * Giving other powers more options to involve themselves in the Uprising, as well as a free Poland in the post-Uprising period
 * Flavor about Poland's internal situation following the Uprising
 * Multiple options for expansion after the Uprising
+ * Commonwealth
+ * Zapadoslavia
+ * Vasa-Jagellonian Empire
 * Potential content for Belarus, Ukraine, and the Baltic states 
 
 # Future Plans
+* Finland
+* Slavic Union formable
+* Great Game rework
+* Zheltorossiya
+* Expanded flavor for Russian America
+* Expanded Far East flavor
 
 # Finished Portions
 
@@ -24,6 +33,11 @@ The other two birthrate national campaigns (low and high) were also brought back
 
 Some bugs were fixed.
 
-Team - 
-* Pixelaes - Lead Dev
-* 
+# Team - 
+* pixelaes - Dev
+* roven - Researcher, Concept Development
+* koba - Researcher, Concept Development
+* dux - Concept Development
+* wyrm - Programming
+* fazek - Concept Development
+* komodo - Concept Development
