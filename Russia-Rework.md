@@ -7,10 +7,7 @@ Currently, the main area of focus is **Poland**. This portion of the rework will
 * Expanding the January Uprising
 * Giving other powers more options to involve themselves in the Uprising, as well as a free Poland in the post-Uprising period
 * Flavor about Poland's internal situation following the Uprising
-* Multiple options for expansion after the Uprising
- * Commonwealth
- * Zapadoslavia
- * Vasa-Jagellonian Empire
+* Multiple options for expansion after the Uprising: Commonwealth, Zapadoslavia, and a Vasa-Jagellonian Empire
 * Potential content for Belarus, Ukraine, and the Baltic states 
 
 # Future Plans
