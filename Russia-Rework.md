@@ -17,13 +17,14 @@ Currently, the main area of focus is **Poland**. This portion of the rework will
 * Finland
 * Slavic Union formable
 * Great Game rework
+* Expanded content for Central Asia
 * Zheltorossiya
 * Expanded flavor for Russian America
 * Expanded Far East flavor
 
 # Finished Portions
 
-## Part 1:
+## Part 1
 
 The first part of the Russia Rework has already been released as part of TGC 2.4.0, involving a major overhaul of provinces in Eastern Europe. This change has allowed for more accurate representation of the Polish-Lithuanian Commonwealth's borders, as well as a better experience with the military in the area. 
 
