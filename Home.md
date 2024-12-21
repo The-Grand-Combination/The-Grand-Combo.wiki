@@ -7,9 +7,9 @@ Firstly, we want to make a map that accurately reflects January 1, 1836 as we ca
 Secondly, we want to quash existing bugs, especially in existing decisions and events.
 Lastly, our desire is to revitalize Vic2, by making mechanics both unique and entertaining, making it feel modern again.
 
-### Current Projects
+## Current Projects
 
-* Russia Rework
+* [Russia Rework](https://github.com/The-Grand-Combination/The-Grand-Combo/wiki/Russia-Rework)
 
 # Relevant Pages
 
