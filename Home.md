@@ -5,7 +5,11 @@ The intent of this mod is to bring together the best things from the Victoria 2 
 
 Firstly, we want to make a map that accurately reflects January 1, 1836 as we can, and incorporates both real world border changes, revanchism and some fantasy.
 Secondly, we want to quash existing bugs, especially in existing decisions and events.
-Lastly, our desire is to revitalzie Vic2, by making mechanics both unique and entertaining, making it feel modern again.
+Lastly, our desire is to revitalize Vic2, by making mechanics both unique and entertaining, making it feel modern again.
+
+### Current Projects
+
+* Russia Rework
 
 # Relevant Pages
 
