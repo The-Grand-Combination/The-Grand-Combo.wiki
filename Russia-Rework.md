@@ -32,7 +32,7 @@ The other two birthrate national campaigns (low and high) were also brought back
 Some bugs were fixed.
 
 # Team - 
-* pixelaes - Dev
+* pixelaes - Developer
 * roven - Researcher, Concept Development
 * koba - Researcher, Concept Development
 * dux - Concept Development
